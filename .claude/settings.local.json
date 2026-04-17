@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash -c 'cd \"c:/Users/pedro/Downloads/Projeto Claude\" && git add -A && git diff --cached --quiet && echo \"nothing to commit\" || git commit -m \"Auto-update: $\\(date +\\\\\"%Y-%m-%d %H:%M:%S\\\\\"\\)\" && git push 2>&1')"
+    ]
+  }
+}
